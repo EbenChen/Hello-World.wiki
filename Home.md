@@ -1,0 +1,5 @@
+第一步：创建远程存储库
+1.1点击NEW repository，填写存储库名和描述、勾选public和使用ReadMe文件初始化存储库，点解Create repository
+第二步：创建分支
+2.1默认会有一个master主分支
+2.2创建合作的分支称为特称分支即：feature，负责做业务或者特征处理的分支，最终需要合并回master分支
